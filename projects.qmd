@@ -1,0 +1,57 @@
+---
+title: "Projects"
+---
+
+# 🌐 Web Projects
+
+Here are some of my web development–related projects:
+
+------------------------------------------------------------------------
+
+## 🍽️ Restaurant Website
+
+-   Built a responsive restaurant website using **React + CSS**\
+-   Features: online menu, reservations, and cart checkout\
+-   Backend: **Node.js + Express + MongoDB**\
+-   Hosted on **Netlify + Render**
+
+[🔗 View Project](https://your-restaurant-demo-link.com)
+
+------------------------------------------------------------------------
+
+## 💳 Payment Gateway Simulation
+
+-   Created a simulated **payment page** using **React, Node.js, and MongoDB**\
+-   Supports multiple payment methods (Cards, Net Banking, UPI)\
+-   Order confirmation page with product + bank details
+
+[🔗 GitHub Repo](https://github.com/your-repo-link)
+
+------------------------------------------------------------------------
+
+## 📊 Interactive Dashboard
+
+-   Built with **R Shiny** and **Flexdashboard**\
+-   Shows live order statistics, revenue, and customer analytics\
+-   Integrated with MongoDB to pull real data
+
+------------------------------------------------------------------------
+
+## 🎟️ Online Reservation System
+
+-   Full-stack app for managing table reservations\
+-   **Frontend:** React (with Framer Motion animations)\
+-   **Backend:** Node.js + MongoDB\
+-   Admin panel to update availability dynamically
+
+------------------------------------------------------------------------
+
+## 🛒 E-Commerce Cart System
+
+-   Cart with **discounts, tax calculation, and offers**\
+-   Connected with product database in MongoDB\
+-   Admin dashboard to view orders and apply offers
+
+[🔗 Live Demo](https://your-ecommerce-link.com)
+
+------------------------------------------------------------------------

@@ -1,0 +1,5 @@
+git remote add origin https://github.com/linisha-10/DemoPortfolio.git
+git branch -M main
+git add --all
+git commit -m "inital commit"
+git push -u origin main

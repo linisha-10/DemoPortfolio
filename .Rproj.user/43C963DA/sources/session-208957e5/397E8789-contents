@@ -1,0 +1,23 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "My Portfolio"
+  navbar:
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Project"
+        href: projects.qmd
+      - text: "About"
+        href: about.qmd
+    right:
+      - text: "Contact"
+        href: contacts.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    css: styles.css

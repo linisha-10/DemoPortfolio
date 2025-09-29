@@ -1,0 +1,12 @@
+---
+title: "About"
+---
+
+# About Me
+
+Hi! I am Linisha, a developer and designer.\
+I love building **clean, responsive web applications** and **data-driven dashboards**.
+
+-   **Location:** Your City\
+-   **Education:** Your Degree\
+-   **Interests:** Coding, Learning, Design

@@ -1,0 +1,16 @@
+---
+title: "Home"
+---
+
+# Welcome to My Portfolio
+
+Hi! I am Linisha, a web developer and data enthusiast.\
+Here you can explore my projects, skills, and ways to contact me.
+
+## Highlights
+
+-   Experienced in **React, R, Python**
+-   Built **web apps, dashboards, and data visualizations**
+-   Passionate about **learning new technologies**
+
+[See my Projects](projects.qmd)

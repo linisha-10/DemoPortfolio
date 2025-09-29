@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Here are some of my web development–related projects:\n\n\n\n\nBuilt a responsive restaurant website using React + CSS\n\nFeatures: online menu, reservations, and cart checkout\n\nBackend: Node.js + Express + MongoDB\n\nHosted on Netlify + Render\n\n🔗 View Project\n\n\n\n\n\nCreated a simulated payment page using React, Node.js, and MongoDB\n\nSupports multiple payment methods (Cards, Net Banking, UPI)\n\nOrder confirmation page with product + bank details\n\n🔗 GitHub Repo\n\n\n\n\n\nBuilt with R Shiny and Flexdashboard\n\nShows live order statistics, revenue, and customer analytics\n\nIntegrated with MongoDB to pull real data\n\n\n\n\n\n\nFull-stack app for managing table reservations\n\nFrontend: React (with Framer Motion animations)\n\nBackend: Node.js + MongoDB\n\nAdmin panel to update availability dynamically\n\n\n\n\n\n\nCart with discounts, tax calculation, and offers\n\nConnected with product database in MongoDB\n\nAdmin dashboard to view orders and apply offers\n\n🔗 Live Demo"
+  },
+  {
+    "objectID": "projects.html#restaurant-website",
+    "href": "projects.html#restaurant-website",
+    "title": "Projects",
+    "section": "",
+    "text": "Built a responsive restaurant website using React + CSS\n\nFeatures: online menu, reservations, and cart checkout\n\nBackend: Node.js + Express + MongoDB\n\nHosted on Netlify + Render\n\n🔗 View Project"
+  },
+  {
+    "objectID": "projects.html#payment-gateway-simulation",
+    "href": "projects.html#payment-gateway-simulation",
+    "title": "Projects",
+    "section": "",
+    "text": "Created a simulated payment page using React, Node.js, and MongoDB\n\nSupports multiple payment methods (Cards, Net Banking, UPI)\n\nOrder confirmation page with product + bank details\n\n🔗 GitHub Repo"
+  },
+  {
+    "objectID": "projects.html#interactive-dashboard",
+    "href": "projects.html#interactive-dashboard",
+    "title": "Projects",
+    "section": "",
+    "text": "Built with R Shiny and Flexdashboard\n\nShows live order statistics, revenue, and customer analytics\n\nIntegrated with MongoDB to pull real data"
+  },
+  {
+    "objectID": "projects.html#online-reservation-system",
+    "href": "projects.html#online-reservation-system",
+    "title": "Projects",
+    "section": "",
+    "text": "Full-stack app for managing table reservations\n\nFrontend: React (with Framer Motion animations)\n\nBackend: Node.js + MongoDB\n\nAdmin panel to update availability dynamically"
+  },
+  {
+    "objectID": "projects.html#e-commerce-cart-system",
+    "href": "projects.html#e-commerce-cart-system",
+    "title": "Projects",
+    "section": "",
+    "text": "Cart with discounts, tax calculation, and offers\n\nConnected with product database in MongoDB\n\nAdmin dashboard to view orders and apply offers\n\n🔗 Live Demo"
+  },
+  {
+    "objectID": "contacts.html",
+    "href": "contacts.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Contact Me\nYou can reach me at:\n\n📧 Email: yourname@example.com\n\n💼 LinkedIn: linkedin.com/in/yourprofile\n\n🐙 GitHub: github.com/yourprofile"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About Me\nHi! I am Linisha, a developer and designer.\nI love building clean, responsive web applications and data-driven dashboards.\n\nLocation: Your City\n\nEducation: Your Degree\n\nInterests: Coding, Learning, Design"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "Hi! I am Linisha, a web developer and data enthusiast.\nHere you can explore my projects, skills, and ways to contact me.\n\n\n\nExperienced in React, R, Python\nBuilt web apps, dashboards, and data visualizations\nPassionate about learning new technologies\n\nSee my Projects"
+  },
+  {
+    "objectID": "index.html#highlights",
+    "href": "index.html#highlights",
+    "title": "Home",
+    "section": "",
+    "text": "Experienced in React, R, Python\nBuilt web apps, dashboards, and data visualizations\nPassionate about learning new technologies\n\nSee my Projects"
+  }
+]

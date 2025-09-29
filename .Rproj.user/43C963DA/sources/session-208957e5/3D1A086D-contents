@@ -1,0 +1,36 @@
+.project-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.project-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 8px;
+}
+
+.project-desc {
+  color: #555;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.project-card a {
+  text-decoration: none;
+  color: #2980b9;
+  font-weight: bold;
+}
+
+.project-card a:hover {
+  text-decoration: underline;
+}
